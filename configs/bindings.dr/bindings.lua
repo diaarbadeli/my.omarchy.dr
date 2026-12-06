@@ -1,4 +1,4 @@
-hl.unbind("SUPER + GRAVE")
+hl.unbind("SUPER + ~")
 hl.unbind("SUPER + SHIFT + ALT + E") -- was new email
 hl.unbind("SUPER + SHIFT + ALT + A") -- was grok
 hl.unbind("SUPER + SHIFT + ALT + A") -- was grok
@@ -28,7 +28,7 @@ hl.unbind("SUPER + CTRL + N") -- was nightlight
 o.bind("SUPER + B", "Browser", "omarchy-launch-browser")
 o.bind("SUPER + E", "Editor", "omarchy-launch-editor")
 o.bind("SUPER + CTRL + N", "Moodist", "omarchy-shell -q io.github.aphelion-studios.omamoodist toggle")
-o.bind("SUPER + SHIFT + H", "File manager", { launch = 'flea --gui "$HOME/dlo"'})
+o.bind("SUPER + SHIFT + H", "Downloads", "folio ~/dlo")
 o.bind("SUPER + SHIFT + CTRL + H", "File manager (cwd)", { launch = 'flea --gui "$(omarchy-cmd-terminal-cwd)"' })
 o.bind("SUPER + SHIFT + M", "Cliamp", { tui = "cliamp", focus = true })
 -- Messaging
@@ -88,7 +88,3 @@ else
   omarchy-notification-send "Phew!"
 fi'
 ]])
--- Voxtype Toggle & Cancel
-o.bind("INSERT", "Dictation Toggle", "voxtype record toggle")
-o.bind("SHIFT + INSERT", "Dictation Cancel", "voxtype record cancel")
-
