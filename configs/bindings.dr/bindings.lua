@@ -1,4 +1,4 @@
-hl.unbind("SUPER + ~")
+hl.unbind("SUPER + GRAVE")
 hl.unbind("SUPER + SHIFT + ALT + E") -- was new email
 hl.unbind("SUPER + SHIFT + ALT + A") -- was grok
 hl.unbind("SUPER + SHIFT + ALT + A") -- was grok
@@ -29,7 +29,6 @@ o.bind("SUPER + B", "Browser", "omarchy-launch-browser")
 o.bind("SUPER + E", "Editor", "omarchy-launch-editor")
 o.bind("SUPER + CTRL + N", "Moodist", "omarchy-shell -q io.github.aphelion-studios.omamoodist toggle")
 o.bind("SUPER + SHIFT + H", "Downloads", "folio ~/dlo")
-o.bind("SUPER + SHIFT + CTRL + H", "File manager (cwd)", { launch = 'flea --gui "$(omarchy-cmd-terminal-cwd)"' })
 o.bind("SUPER + SHIFT + M", "Cliamp", { tui = "cliamp", focus = true })
 -- Messaging
 o.bind("SUPER + SHIFT + T", "Telegram", 'omarchy-launch-or-focus-webapp "Telegram" "https://web.telegram.org/a/"')
