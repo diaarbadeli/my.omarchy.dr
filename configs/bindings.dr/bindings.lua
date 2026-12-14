@@ -33,7 +33,7 @@ o.bind("SUPER + SHIFT + M", "Cliamp", { tui = "cliamp", focus = true })
 -- Messaging
 o.bind("SUPER + SHIFT + T", "Telegram", 'omarchy-launch-or-focus-webapp "Telegram" "https://web.telegram.org/a/"')
 o.bind("SUPER + SHIFT + B", "Bale", 'omarchy-launch-or-focus-webapp "Bale" "https://web.bale.ai/chat"')
-o.bind("SUPER + SHIFT + G", "Omamail", "omarchy shell shell toggle omamail '{}'")
+o.bind("SUPER + SHIFT + G", "Omamail", "omarchy-shell shell toggle reavann.omamail '{}'")
 -- better AI
 o.bind("SUPER + A", "Deepseek", 'omarchy-launch-or-focus-webapp "deepseek" "https://chat.deepseek.com/"')
 o.bind("SUPER + SHIFT + Z", "z.ai", 'omarchy-launch-or-focus-webapp "z.ai" "https://chat.z.ai/"')
