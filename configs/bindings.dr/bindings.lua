@@ -44,6 +44,7 @@ o.bind("SUPER + SHIFT + V", "ChatGPT", 'omarchy-launch-or-focus-webapp "ChatGPT"
 o.bind("SUPER + L", "Lock system", "omarchy-system-lock")
 o.bind("SUPER + SHIFT + L", "Lock screen explorer", "omarchy-shell lock explore")
 o.bind("SUPER + GRAVE", "WireGuard toggle", "omarchy-shell glafeara.wireguard toggle")
+o.bind("SUPER + H", "Open Happ", "gtk-launch Happ")
 o.bind("SUPER + CTRL + GRAVE", "WireGuard panel", "omarchy-shell glafeara.wireguard open") -- super caps grave
 o.bind("SUPER + SHIFT + P", "Omaplug", function()
     os.execute([[
